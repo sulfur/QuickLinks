@@ -1,0 +1,25 @@
+.gate-brand,
+.wordmark {
+  container-type: inline-size;
+}
+
+.ascii.brand-art {
+  color: var(--logo-ink);
+  text-align: left;
+  font-family: Consolas, "Courier New", monospace;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  text-shadow: 0 0 .45px currentColor;
+  overflow: visible;
+}
+
+.gate-brand .ascii.brand-art {
+  width: max-content;
+  font-size: min(5.4px, calc(100cqi / 50));
+}
+
+.wordmark .ascii.brand-art {
+  width: max-content;
+  font-size: min(4.65px, calc(100cqi / 50));
+}
